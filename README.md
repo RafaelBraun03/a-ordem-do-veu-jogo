@@ -8,13 +8,31 @@ Ninguém parte sem que alguém diga o seu nome. Quando isso deixa de acontecer, 
 
 > **Versão de teste.** O jogo pode ser jogado do começo ao fim, mas ainda recebe ajustes.
 
-## Como instalar no Windows
+## Baixar
 
-1. Abra a [página de download](https://github.com/RafaelBraun03/a-ordem-do-veu-jogo/releases/latest).
-2. Em **Assets**, baixe o arquivo que começa com `A-Ordem-do-Veu-Instalador`. Os arquivos "Source code" não são o jogo.
-3. Abra o arquivo e siga as telas. No fim, o jogo aparece na área de trabalho e no menu Iniciar.
+| Sua situação | O que baixar | Tamanho |
+|---|---|---|
+| **Ainda não tenho o jogo** | [Baixar o jogo completo](https://github.com/RafaelBraun03/a-ordem-do-veu-jogo/releases/latest/download/A-Ordem-do-Veu-Instalador.exe) | 98 MB |
+| **Já tenho o jogo e quero atualizar** | [Baixar só a atualização](https://github.com/RafaelBraun03/a-ordem-do-veu-jogo/releases/latest/download/A-Ordem-do-Veu-Atualizador.exe) | menos de 1 MB |
 
-O Windows pode mostrar o aviso "O Windows protegeu o computador", porque o instalador ainda não tem certificado digital. Se você baixou o arquivo desta página, clique em **Mais informações** e em **Executar assim mesmo**.
+Os dois links trazem sempre a versão mais nova. O que mudou em cada uma está em [Releases](https://github.com/RafaelBraun03/a-ordem-do-veu-jogo/releases).
+
+### Instalar
+
+Abra o arquivo baixado e siga as telas. No fim, o jogo aparece na área de trabalho e no menu Iniciar.
+
+### Atualizar
+
+1. Feche o jogo.
+2. Abra o arquivo de atualização. Ele encontra o jogo sozinho e troca só o que mudou.
+
+Não é preciso desinstalar nem reinstalar, e **seu progresso continua**.
+
+A partir da versão 0.9.1, o próprio jogo avisa na capa quando há versão nova. Para atualizar por ele, use **Opções > Atualizar o jogo**.
+
+### Se o Windows mostrar um aviso
+
+O aviso "O Windows protegeu o computador" pode aparecer porque os arquivos ainda não têm certificado digital. Se você baixou desta página, clique em **Mais informações** e em **Executar assim mesmo**.
 
 **Você precisa de:** Windows 10 ou 11 de 64 bits, cerca de 350 MB livres e teclado e mouse ou controle de Xbox. Depois de instalado, o jogo funciona sem internet.
 
@@ -69,6 +87,6 @@ Uma imagem da tela ajuda muito. Se for contar algo da história, escreva "spoile
 
 ## Autor
 
-Criação e direção: **Rafael Braun**. Desenvolvido com Claude, da Anthropic.
+Criação e direção: **Rafael Braun**.
 
 © 2026 Rafael Braun. Todos os direitos reservados. Você pode jogar, mas não pode copiar, vender ou redistribuir o jogo sem autorização. Veja [LICENCA.txt](LICENCA.txt).
